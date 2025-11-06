@@ -1,0 +1,59 @@
+# Python
+./backend/__pycache__
+./backend/core/__pycache__
+./backend/models/__pycache__
+./backend/routes/__pycache__
+./backend/services/__pycache__
+./backend/utils/__pycache__
+
+./backend/*.pyc
+./backend/*.pyo
+./backend/*.pyd
+./backend/.venv/
+./backend/venv/
+./backend/ENV/
+./backend/env/
+./backend/*.env
+# Byte-compiled / optimized / DLL files
+
+./frontend/node_modules/
+./frontend/.next/
+./frontend/.nuxt/
+./frontend/dist/
+./frontend/.nuxt-storybook/
+# Local env files
+./frontend/.env
+./frontend/.env.local
+./frontend/.env.*.local
+# Logs
+./logs/
+# General Python
+
+
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+ENV/
+env/
+*.env
+./backend/.env
+
+
+# Data & models (do not commit large files)
+data/
+asr/*/models/
+tts/*/models/
+llm/adapters/
+logs/
+
+# System
+.DS_Store
+.vscode/
+.idea/
+
+# Ollama / local caches
+ollama/
